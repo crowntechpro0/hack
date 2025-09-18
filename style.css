@@ -1,0 +1,64 @@
+body {
+    /* background-color: black; */
+}
+.cont {
+    position: relative;
+    display: flex;
+    height: 90px;
+    width: 1500px;
+    background-color: rgb(54, 77, 100);
+    color: white;
+    border-radius: 50px;
+    margin-left: 20px;
+    align-items: center;
+    justify-content: end;
+    font-size: 20px;
+    margin-bottom: 300px;
+}
+
+header {
+ background:url('hackathon3.jpg') no-repeat center/cover;
+}
+.cont span {
+    margin-right: 50px;
+}
+
+.img {
+    /* margin-left: 50px; */
+    position: absolute;
+    left: 50;
+    font-size: 50px;
+    color: white;
+}
+.word1 {
+    color: white;
+    margin-left: 50px;
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+.word2 {
+    color: white;
+    margin-left: 50;
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+.word3 {
+    color: white;
+    margin-left: 50px;
+    margin-right: 900px;
+    font-size: 21px;
+}
+
+.doubleimg {
+    margin-top: 3%;
+    margin-left: 55px;
+}
+
+.abs1 {
+    margin-left: 900px;
+    font-size: 70px;
+    color: rgb(6, 6, 6);
+    margin-top: -25%;
+    
+
+}
